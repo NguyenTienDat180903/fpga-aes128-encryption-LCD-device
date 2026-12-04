@@ -1,0 +1,27 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.bak
+*.qws
+*.rpt
+*.summary
+*.sof
+*.pof
+*.jdi
+*.sld
+*.qdf
+qar_info.json
+
+# PlatformIO
+.pio/
+.vscode/
+*.code-workspace
+
+# Archives / OS
+*.zip
+*.rar
+Thumbs.db
+.DS_Store
